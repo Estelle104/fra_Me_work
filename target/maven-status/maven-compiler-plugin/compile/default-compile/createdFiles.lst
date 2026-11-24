@@ -1,3 +1,4 @@
+com/framework/database/DatabaseConfig.class
 com/framework/annotation/RoleRequired.class
 com/framework/servlet/FrontControllerServlet.class
 com/framework/util/Session.class
@@ -7,6 +8,7 @@ com/framework/upload/UploadedFile.class
 com/framework/upload/MultipartParser$MultipartData.class
 com/framework/util/Mapping.class
 com/framework/annotation/Controller.class
+com/framework/database/JpaConfig.class
 com/framework/listener/ApplicationListener.class
 com/framework/util/ModelView.class
 com/framework/annotation/Json.class
