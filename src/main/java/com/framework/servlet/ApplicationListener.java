@@ -27,6 +27,8 @@ public class ApplicationListener implements ServletContextListener {
 
             ServletContext context = sce.getServletContext();
 
+            String pathQr = context.getInitParameter("pathQr");
+
             // 1. Créer le contexte Spring
             AnnotationConfigApplicationContext spring =
                     new AnnotationConfigApplicationContext();
@@ -107,11 +109,7 @@ public class ApplicationListener implements ServletContextListener {
             System.out.println("Framework initialise avec succes");
 
         } catch (Exception e) {
-
-            throw new RuntimeException(
-                    "Erreur lors de l'initialisation du framework",
-                    e
-            );
+            throw new RuntimeException("Erreur lors de l'initialisation du framework",e);
         }
     }
 

@@ -223,6 +223,7 @@ public class FrontControllerServlet extends HttpServlet {
 
                 String json;
 
+                // ca ne gere pas encore le cas d'un tableau
                 if (retour instanceof ModelView) {
                     json = Utilitaire.toJson(((ModelView) retour).getAttribute());
 
