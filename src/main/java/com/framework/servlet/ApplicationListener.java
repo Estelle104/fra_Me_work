@@ -37,7 +37,8 @@ public class ApplicationListener implements ServletContextListener {
             String pack = context.getInitParameter("controller");
 
             // 3. Scanner les contrôleurs
-            spring.scan(pack);
+            // spring.scan(pack);
+            spring.scan(pack,"service","messaging");
 
             // 4. Vérifier la configuration de la base de données
             String dbUrl = context.getInitParameter("db.url");
